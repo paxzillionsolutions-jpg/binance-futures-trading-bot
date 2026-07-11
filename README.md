@@ -27,8 +27,9 @@ Additional Features
 
 ---
 
-Project Structure
+## Project Structure
 
+```text
 trading_bot/
 │
 ├── bot/
@@ -43,9 +44,11 @@ trading_bot/
 │   └── trading.log
 │
 ├── .env
+├── .gitignore
 ├── cli.py
 ├── requirements.txt
 └── README.md
+```
 
 ---
 
