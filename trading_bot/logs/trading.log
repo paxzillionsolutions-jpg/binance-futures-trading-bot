@@ -1,0 +1,20 @@
+2026-07-12 00:15:12,414 | INFO | Fetched 3 account balances.
+2026-07-12 00:15:35,700 | INFO | Fetched 1 active positions.
+2026-07-12 00:16:01,685 | INFO | Fetched 4 orders for BTCUSDT
+2026-07-12 00:16:41,662 | INFO | Live Price | Symbol=BTCUSDT | Price=64313.8
+2026-07-12 00:16:42,314 | INFO | MARKET Order Request | Symbol=BTCUSDT | Side=BUY | Qty=0.001
+2026-07-12 00:16:42,948 | INFO | Order Created Successfully | Order ID=20972524719
+2026-07-12 00:16:44,116 | INFO | 
+================ ORDER DETAILS ================
+Order ID      : 20972524719
+Status        : FILLED
+Symbol        : BTCUSDT
+Side          : BUY
+Type          : MARKET
+Executed Qty  : 0.0010
+Average Price : 64327.200000
+===============================================
+
+2026-07-12 00:17:26,292 | INFO | Fetched 5 orders for BTCUSDT
+2026-07-12 00:17:53,357 | INFO | Fetched 2 open orders for BTCUSDT
+2026-07-12 00:18:07,435 | INFO | Fetched 3 account balances.
