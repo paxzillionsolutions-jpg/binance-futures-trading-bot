@@ -61,7 +61,7 @@ Installation
 
 Clone the repository:
 
-git clone <repository-url>
+git clone <https://github.com/paxzillionsolutions-jpg/binance-futures-trading-bot.git>
 cd trading_bot
 
 Create a virtual environment:
